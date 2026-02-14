@@ -1,0 +1,14 @@
+@use '../helpers' as *;
+
+.task-card {
+  margin: 0 rem(8);
+  background-color: var(--color-dark-15);
+  border-radius: rem(5);
+  padding: rem(8) rem(12);
+
+    @include hover {
+    color: var(--color-accent);
+    background-color: var(--color-dark-10);
+    border-color: var(--color-accent);
+  }
+}

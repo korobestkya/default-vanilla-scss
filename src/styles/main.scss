@@ -1,0 +1,22 @@
+@use 'normalize';
+@use 'fonts';
+@use 'variables';
+@use 'utils';
+@use 'globals';
+
+@use 'blocks/board';
+@use 'blocks/task-card';
+@use 'blocks/list';
+
+
+
+@use 'blocks/icon';
+@use 'blocks/logo';
+@use 'blocks/button';
+@use 'blocks/header';
+@use 'blocks/footer';
+@use 'blocks/section';
+@use 'blocks/field';
+@use 'blocks/select';
+@use 'blocks/checkbox';
+@use 'blocks/starter'

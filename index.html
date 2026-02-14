@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/public/favicon/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script type="module" src="/src/js/favicon.js"></script>
+    <link rel="stylesheet" href="/src/styles/main.scss">
+    <title>Starter Pack (VITE, SCSS) </title>
+  </head>
+<body>
+  <header class="starter-header full-vw-line full-vw-line--bottom">
+    <div class="container starter-header__inner">
+      <a class="starter-header__logo" href="/" aria-label="Starter Pack">
+        <span class="starter-header__logo-mark">SP</span>
+        <span class="starter-header__logo-text">Vite + SCSS Starter</span>
+      </a>
+
+      <nav class="starter-header__nav" aria-label="Навигация">
+        <a class="starter-header__link" href="#features">Features</a>
+        <a class="starter-header__link" href="#structure">Structure</a>
+        <a class="starter-header__link" href="#get-started">Get started</a>
+      </nav>
+
+      <a class="button button--accent starter-header__cta" href="#get-started">Start</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="starter-hero">
+      <div class="container starter-hero__inner">
+        <div class="starter-hero__content">
+          <h1 class="h1 starter-hero__title">
+            Starter Pack для проектов на Vite + SCSS
+          </h1>
+
+          <p class="starter-hero__text">
+            Готовая база: нормализация, переменные, контейнер, типографика, кнопки и базовая структура.
+            Подключай и начинай верстать без лишней рутины.
+          </p>
+
+          <div class="starter-hero__actions">
+            <a class="button button--accent" href="#get-started">Установить</a>
+            <a class="button button--dark-gray" href="#structure">Посмотреть структуру</a>
+          </div>
+
+          <div class="starter-hero__badges">
+            <span class="starter-badge">Vite</span>
+            <span class="starter-badge">SCSS</span>
+            <span class="starter-badge">CSS Variables</span>
+            <span class="starter-badge">BEM-friendly</span>
+          </div>
+        </div>
+
+        <!-- справа можно оставить место под иллюстрацию/превью -->
+        <div class="starter-hero__preview" aria-hidden="true">
+          <div class="starter-preview-card">
+            <div class="starter-preview-card__top">
+              <span class="starter-dot"></span>
+              <span class="starter-dot"></span>
+              <span class="starter-dot"></span>
+            </div>
+            <div class="starter-preview-card__body">
+              <p class="starter-preview-card__line"></p>
+              <p class="starter-preview-card__line"></p>
+              <p class="starter-preview-card__line"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="starter-section full-vw-line full-vw-line--top full-vw-line--bottom" id="features">
+      <div class="container">
+        <div class="starter-section__head">
+          <h2 class="h2">Что внутри</h2>
+          <p>Короткий набор, который нужен почти в каждом проекте.</p>
+        </div>
+
+        <div class="starter-grid">
+          <article class="starter-card circle-icon">
+            <h4 class="h4 starter-card__title">Нормализация + базовые стили</h4>
+            <p class="starter-card__text">
+              Reset, box-sizing, типографика, a/button transitions, prefers-reduced-motion.
+            </p>
+          </article>
+
+          <article class="starter-card circle-icon">
+            <h4 class="h4 starter-card__title">CSS Variables</h4>
+            <p class="starter-card__text">
+              Цвета, шрифты, ширина контейнера, паддинги, границы, тени — уже в <code>:root</code>.
+            </p>
+          </article>
+
+          <article class="starter-card circle-icon">
+            <h4 class="h4 starter-card__title">Готовые утилиты</h4>
+            <p class="starter-card__text">
+              <code>.container</code>, <code>.visually-hidden</code>, <code>.hidden-mobile</code> / <code>.visible-mobile</code>.
+            </p>
+          </article>
+
+          <article class="starter-card circle-icon">
+            <h4 class="h4 starter-card__title">Кнопки</h4>
+            <p class="starter-card__text">
+              <code>.button</code>, <code>.button--accent</code>, <code>.button--dark-gray</code> — сразу можно юзать.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- STRUCTURE -->
+    <section class="starter-section" id="structure">
+      <div class="container">
+        <div class="starter-section__head">
+          <h2 class="h2">Структура проекта</h2>
+          <p>Пример того, как удобно разложить SCSS и компоненты.</p>
+        </div>
+
+        <div class="starter-two-col">
+          <div class="starter-panel">
+            <h4 class="h4">Папки</h4>
+            <pre class="starter-code"><code>src/
+  assets/
+    fonts/
+    img/
+    icons/
+  styles/
+    _vars.scss
+    _mixins.scss
+    _globals.scss
+    blocks/
+      button.scss
+      header.scss
+      hero.scss
+      section.scss
+    main.scss
+  js/
+    main.js
+index.html</code></pre>
+          </div>
+
+          <div class="starter-panel">
+            <h4 class="h4">Подключение</h4>
+            <pre class="starter-code"><code>// src/styles/main.scss
+@use "./vars";
+@use "./mixins";
+@use "./globals";
+
+@use "./blocks/button";
+@use "./blocks/header";
+@use "./blocks/hero";
+@use "./blocks/section";</code></pre>
+
+            <p class="starter-panel__hint">
+              Идея: глобальное отдельно, секции/блоки — отдельно. Как “LEGO”: подключил нужное.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GET STARTED -->
+    <section class="starter-section full-vw-line full-vw-line--top" id="get-started">
+      <div class="container">
+        <div class="starter-cta">
+          <div class="starter-cta__text">
+            <h2 class="h2">Быстрый старт</h2>
+            <p>Установи зависимости и запусти dev-сервер.</p>
+          </div>
+
+          <div class="starter-cta__actions">
+            <pre class="starter-code starter-code--compact"><code>npm i
+npm run dev</code></pre>
+
+            <a class="button button--accent" href="#">Open README</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="starter-footer full-vw-line full-vw-line--top">
+    <div class="container starter-footer__inner">
+      <p>© Starter Pack • Vite + SCSS</p>
+      <a href="#features">Наверх</a>
+    </div>
+  </footer>
+</body>
+
+</html>

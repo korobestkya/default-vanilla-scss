@@ -1,0 +1,42 @@
+@use '../helpers' as *;
+
+.board {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    overflow: auto;
+    flex-grow: 1;
+    height: 100vh;
+    overflow: hidden;
+    gap:rem(20);
+    background-image: url('../../img/bg.jpg');
+    background-size: cover;
+    background-position: center center;
+
+  &__container{ 
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    flex-grow: 1;
+    overflow-y: auto;
+
+  }
+
+  &__header{
+    height:rem(80);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #00000075;
+    backdrop-filter: blur(10px);
+  }
+
+  &__content{
+    display: flex;
+    flex-direction: row;
+    scrollbar-width: thin !important;
+    overflow: auto hidden;
+    gap:rem(20)
+  }
+  
+}
